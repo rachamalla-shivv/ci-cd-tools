@@ -2,7 +2,7 @@
 data "aws_ami" "joindevops" {
 
     most_recent = true
-    owners = ["956298403603"]
+    owners = ["973714476881"]
 
     filter {
         name   = "name"
