@@ -2,11 +2,11 @@
 data "aws_ami" "joindevops" {
 
     most_recent = true
-    owners = ["973714476881"]
+    owners = ["956298403603"]
 
     filter {
         name   = "name"
-        values = ["RHEL-9-DevOps-Practice"]
+        values = ["Redhat-9-DevOps-Pracice"]
     }
 
     filter {
